@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* Override Leaflet tooltip style */
+.pm-tooltip {
+  background: white !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 10px !important;
+  padding: 8px 12px !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12) !important;
+  font-size: 12px !important;
+  color: #111827 !important;
+  font-family: system-ui, sans-serif !important;
+}
+
+.pm-tooltip::before {
+  display: none !important;
+}
+
+/* Hide Leaflet's default attribution on small screens */
+@media (max-width: 480px) {
+  .leaflet-control-attribution {
+    font-size: 9px !important;
+  }
+}
